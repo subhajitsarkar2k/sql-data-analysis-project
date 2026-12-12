@@ -65,7 +65,7 @@ CREATE TABLE gold.dim_customers (
     country NVARCHAR(50),
     marital_status NVARCHAR(50),
     gender NVARCHAR(50),
-    birthdate DATE,
+    birth_date DATE,
     create_date DATE
 );
 GO
